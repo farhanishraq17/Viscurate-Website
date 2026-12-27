@@ -125,6 +125,13 @@ section[id] {
   box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
 }
 
+.poster-img {
+  display: block;
+  border: 1px solid #ece6e6;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
 .section-title {
   text-align: center;
 }
